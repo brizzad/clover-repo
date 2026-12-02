@@ -1,0 +1,121 @@
+{
+ "advisories": [],
+ "channel": "dev",
+ "commit": "5ed435c23a116263c745fec6bcb8ba44000751da",
+ "database": {
+  "sha256": "a3abdbf555e65f00ea477675f670c33f01371ebeb274df6b87cff67737e11921",
+  "size": 4816
+ },
+ "expires": "2026-12-16T17:05:49Z",
+ "format": 1,
+ "packages": {
+  "clover-admin": {
+   "file": "clover-admin-0.4.0-20261202164400-any.pkg.tar.zst",
+   "sha256": "79be778f8818dee63067f01d87a7ad32e45a64eb4803a558f0f80ec74bfb5efd",
+   "size": 20103,
+   "version": "0.4.0-20261202164400"
+  },
+  "clover-ai": {
+   "file": "clover-ai-0.1.0-20261202164400-any.pkg.tar.zst",
+   "sha256": "60b00c1656e4d69cbac6bd2ef86f0fd71b3fb83c584b4e3091612600650de141",
+   "size": 4148,
+   "version": "0.1.0-20261202164400"
+  },
+  "clover-base": {
+   "file": "clover-base-0.1.0-20261202164400-any.pkg.tar.zst",
+   "sha256": "dac20776ea194ae5777b7b8b6418d72a5bda1008c235ac556c1cae03c4ffe3b5",
+   "size": 9623,
+   "version": "0.1.0-20261202164400"
+  },
+  "clover-branding": {
+   "file": "clover-branding-0.1.0-20261202164400-any.pkg.tar.zst",
+   "sha256": "523c3e24f710504f874e87924a665135107b7d759e9d2fb1b9298aa9c5b43d3f",
+   "size": 890378,
+   "version": "0.1.0-20261202164400"
+  },
+  "clover-center": {
+   "file": "clover-center-0.4.0-20261202164400-any.pkg.tar.zst",
+   "sha256": "de84ae4b339d305aeda68c40a82c3ba0f9151208192ded8642fe48318d5b24b3",
+   "size": 91483,
+   "version": "0.4.0-20261202164400"
+  },
+  "clover-desktop": {
+   "file": "clover-desktop-0.1.0-20261202164400-any.pkg.tar.zst",
+   "sha256": "3108ba47a18a7dd861ad2582efb4e93f3a2ad2fe7781a9dde0af313fe0a8a77a",
+   "size": 70645,
+   "version": "0.1.0-20261202164400"
+  },
+  "clover-hyprbars": {
+   "file": "clover-hyprbars-0.57.2.r0.f2747de-20261202164400-x86_64.pkg.tar.zst",
+   "sha256": "dde2077324e8b6346db8adcde718bc911d0e4c3f70047a94913c15753b0bad83",
+   "size": 144928,
+   "version": "0.57.2.r0.f2747de-20261202164400"
+  },
+  "clover-keyring": {
+   "file": "clover-keyring-20261114-20261202164400-any.pkg.tar.zst",
+   "sha256": "ea9f2be9df5cd154018838d504b99e102291b76ee4110656205da1699d05dbb6",
+   "size": 5165,
+   "version": "20261114-20261202164400"
+  },
+  "clover-leaf": {
+   "file": "clover-leaf-1.0.0-20261202164400-x86_64.pkg.tar.zst",
+   "sha256": "7131bca33818238d343616dbacc4f7807466fdf97c297c18cc6965489f469e0b",
+   "size": 100356103,
+   "version": "1.0.0-20261202164400"
+  },
+  "clover-security": {
+   "file": "clover-security-0.2.0-20261202164400-any.pkg.tar.zst",
+   "sha256": "4a56edf9632e4f9092208b7071ff08c4b29b1b438f33cc8f4f25f0710edd21ef",
+   "size": 21005,
+   "version": "0.2.0-20261202164400"
+  },
+  "clover-theme-classic": {
+   "file": "clover-theme-classic-0.1.0-20261202164400-any.pkg.tar.zst",
+   "sha256": "2a11f351479f9f30917d71546c1ac8cf3408501b2d51d9d78900404f567161d2",
+   "size": 859412,
+   "version": "0.1.0-20261202164400"
+  },
+  "clover-theme-mac": {
+   "file": "clover-theme-mac-0.1.0-20261202164400-any.pkg.tar.zst",
+   "sha256": "169e3b396e05548736311885f53c1f59820843fd3986236c82c5d2f54565f01d",
+   "size": 11561311,
+   "version": "0.1.0-20261202164400"
+  },
+  "clover-theme-windows": {
+   "file": "clover-theme-windows-0.1.0-20261202164400-any.pkg.tar.zst",
+   "sha256": "15f0930a7fa3766d346039a8c8797d9ce628452d8fc67987cd8ba0cd614c4bd8",
+   "size": 12484771,
+   "version": "0.1.0-20261202164400"
+  },
+  "clover-tools": {
+   "file": "clover-tools-0.4.0-20261202164400-any.pkg.tar.zst",
+   "sha256": "9e26178534e5acac293b20b9e87d02313d31f3769f5c97bddd3a30a81ad3233b",
+   "size": 578744,
+   "version": "0.4.0-20261202164400"
+  },
+  "clover-vmtools": {
+   "file": "clover-vmtools-0.2.0-20261202164400-any.pkg.tar.zst",
+   "sha256": "44cad3f9fedcb56ecf85c5f58a8479959fe1014b95265b75b344a8d7885a7d31",
+   "size": 77507,
+   "version": "0.2.0-20261202164400"
+  }
+ },
+ "published": "2026-12-02T17:05:49Z",
+ "serial": 20261202170549,
+ "sources": {
+  "clover-admin": "5fb342646c3b5a0bbdb6d74e8335f2b087c6590bee20d2dfcbdf739d7ecddfb6",
+  "clover-base": "85c509d6948518188f15387c712f7d6674be52627ed88bea694fb3376d8876c0",
+  "clover-branding": "ae01b22b82d3cb33408304d152e3db5b2e8b4aed37bca76eb401915fb43e90d5",
+  "clover-center": "2d8ec28668999b603c746d25e15f988b05cf9fe3fa57ed7c9eb2360495f68258",
+  "clover-desktop": "4dff5c7f115232f564ff6b893580f23cb37e9b06b13a03c2df4ea82f7c2b3942",
+  "clover-hyprbars": "f3e83c9f6070614b93d1909ed401b12f72b0161c418049081ce7aab81d7efe74",
+  "clover-keyring": "59b8a532dd3a4906826272bcf2e78d1e7fbfaf27649fcbffdda60aab22fc526e",
+  "clover-leaf": "f2ae051d2c97c0f3064309a3ffa9cd418073ec5dc497dd89263ba2ca27595b0c",
+  "clover-security": "7a606990e948c3c5a85966308cbb28b148db24e3a8482ed70c204bc5c94adaa4",
+  "clover-theme-classic": "d745748b49049c9b61aebece927ae17e6e4223445557d9182f035699c4df2a2c",
+  "clover-theme-mac": "facf0809cf47c13f5f22dcaf39394190d0f1dfff8e490ff72e559dfb3a4818b0",
+  "clover-theme-windows": "47014bec219e9e43429f990eaf9e49732bf4be733e1828e70a9782b9ea5d7710",
+  "clover-tools": "1d4ff20a3067bc6d29870bdee6bc172a80a3cb8d49da62e26175d30fcf2bf3a3",
+  "clover-vmtools": "5d7ab83845fc93cb99876e9501fdb7f819b7418717152d3a61f77422f648f7e9"
+ }
+}
